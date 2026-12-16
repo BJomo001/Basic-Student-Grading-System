@@ -65,7 +65,7 @@ body {
     font-size: 11px;
     letter-spacing: 2px;
     font-weight: 700;
-    color: var(--muted);
+    color: black;
 }
 
 /* Main content */
@@ -120,7 +120,7 @@ body {
 }
 
 .hero p {
-    color: var(--muted);
+    color: black;
     font-size: 14px;
     line-height: 1.8;
     max-width: 480px;
@@ -163,7 +163,7 @@ body {
 }
 
 .card-heading p {
-    color: var(--muted);
+    color: #6759c8;
     font-size: 12px;
     margin-top: 5px;
 }
@@ -204,7 +204,7 @@ body {
     position: absolute;
     right: 17px;
     top: 20px;
-    color: var(--muted);
+    color: black;
     font-size: 13px;
     font-weight: 700;
 }
@@ -212,7 +212,7 @@ body {
 .input-section small {
     display: block;
     margin-top: 9px;
-    color: var(--muted);
+    color: black;
     font-size: 11px;
 }
 
@@ -266,7 +266,7 @@ body {
     align-items: center;
     justify-content: center;
     gap: 10px;
-    color: var(--muted);
+    color: black;
     font-size: 12px;
 }
 
@@ -314,7 +314,7 @@ body {
     display: flex;
     gap: 9px;
     align-items: center;
-    color: var(--muted);
+    color: black;
     font-size: 10px;
     line-height: 1.6;
 }
@@ -333,7 +333,7 @@ body {
 }
 
 .grade-scale > p {
-    color: var(--muted);
+    color: black;
     font-size: 12px;
     margin-top: 8px;
     margin-bottom: 22px;
@@ -374,7 +374,7 @@ body {
 
 .grade-item small {
     display: block;
-    color: var(--muted);
+    color: #6759c8;
     font-size: 9px;
     margin-top: 4px;
 }
@@ -400,7 +400,7 @@ footer {
     flex-wrap: wrap;
     padding-left: 9%;
     padding-right: 9%;
-    color: var(--muted);
+    color: black;
     font-size: 11px;
 }
 
