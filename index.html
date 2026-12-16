@@ -1,21 +1,144 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">    
-    <title>Standard Grading System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GradeFlow | Student Grading System</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
-    
-<h1>Student Grading System</h1>
 
-    <label for="marks">Please enter your marks:</label>
-    <input type="number" id="marks" placeholder="Enter marks (0-100)">
+    <header class="navbar">
+        <a href="#" class="brand">
+            <span class="brand-icon">G</span>
+            GradeFlow<span class="brand-dot">.</span>
+        </a>
 
-    <button onclick="Gradecheck()">Check Grade</button>
+        <span class="nav-label">STUDENT GRADING SYSTEM</span>
+    </header>
 
-    <p id="result"></p>
+    <main class="main-container">
 
-<script src="main.js"></script>    
+        <section class="hero">
+            <div class="eyebrow">
+                <span class="status-dot"></span>
+                SMART GRADING TOOL
+            </div>
+
+            <h1>
+                Your academic performance,
+                <span>simplified.</span>
+            </h1>
+
+            <p>
+                Discover your grade instantly. Enter your marks
+                and let GradeFlow do the calculations for you.
+            </p>
+        </section>
+
+        <section class="grading-card">
+
+            <div class="card-heading">
+                <div class="card-icon">✦</div>
+                <div>
+                    <h2>Grade Calculator</h2>
+                    <p>Calculate your academic grade</p>
+                </div>
+            </div>
+
+            <div class="input-section">
+                <label for="marks">Enter your examination marks</label>
+
+                <div class="input-wrapper">
+                    <input
+                        type="number"
+                        id="marks"
+                        placeholder="e.g. 85"
+                        min="0"
+                        max="100"
+                        onkeydown="if(event.key === 'Enter') Gradecheck()"
+                    >
+                    <span class="input-suffix">/ 100</span>
+                </div>
+
+                <small>Enter a score between 0 and 100.</small>
+            </div>
+
+            <button class="grade-button" onclick="Gradecheck()">
+                Check My Grade
+                <span>→</span>
+            </button>
+
+            <div id="result" class="result" aria-live="polite">
+                <div class="result-placeholder">
+                    <span>✧</span>
+                    <p>Your result will appear here.</p>
+                </div>
+            </div>
+
+            <div class="grading-note">
+                <span>ⓘ</span>
+                Your grade is calculated automatically based on your marks.
+            </div>
+
+        </section>
+
+        <section class="grade-scale">
+            <h3>Grading Scale</h3>
+            <p>Understand how your marks translate into grades.</p>
+
+            <div class="grade-list">
+                <div class="grade-item">
+                    <span class="grade-badge grade-a">A</span>
+                    <div><strong>90 – 100</strong><small>Distinction</small></div>
+                </div>
+
+                <div class="grade-item">
+                    <span class="grade-badge grade-am">A-</span>
+                    <div><strong>80 – 89</strong><small>Excellent</small></div>
+                </div>
+
+                <div class="grade-item">
+                    <span class="grade-badge grade-b">B+</span>
+                    <div><strong>70 – 79</strong><small>Very Good</small></div>
+                </div>
+
+                <div class="grade-item">
+                    <span class="grade-badge grade-bm">B-</span>
+                    <div><strong>60 – 69</strong><small>Good</small></div>
+                </div>
+
+                <div class="grade-item">
+                    <span class="grade-badge grade-c">C</span>
+                    <div><strong>50 – 59</strong><small>Average</small></div>
+                </div>
+
+                <div class="grade-item">
+                    <span class="grade-badge grade-d">D</span>
+                    <div><strong>40 – 49</strong><small>Below Average</small></div>
+                </div>
+
+                <div class="grade-item">
+                    <span class="grade-badge grade-f">F</span>
+                    <div><strong>0 – 39</strong><small>Fail</small></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 GradeFlow. Built for better academic performance.</p>
+        <span>Learn. Improve. Succeed.</span>
+    </footer>
+
+    <script src="main.js"></script>
+
 </body>
 </html>
